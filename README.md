@@ -38,9 +38,13 @@ flowchart TD
 ```
 
 ## Run and verify
-Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test evaluates all420 total/maximum configurations and 39178 catalogue entries, independently enumerated exact counts and order, every conjugate/involution, selected first/middle/last index and invalid/clamp/history. Hosted browser checks actual SVG tile counts and coordinates, complete catalogue rows, exact receipts, draft isolation, native keyboard/touch, empty case and narrow responsive layout. These are intended checks until hosted evidence completes.
+Serve static site directory over HTTP; runtime has no dependencies. Node24 npm test evaluates all420 total/maximum configurations and 39178 catalogue entries, independently enumerated exact counts and order, every conjugate/involution, selected first/middle/last index and invalid/clamp/history. Hosted browser checks actual SVG tile counts and coordinates, complete catalogue rows, exact receipts, draft isolation, native keyboard/touch, empty case and narrow responsive layout. The initial hosted verification is recorded below.
 
 ## Sources and limits
 NIST [DLMF §26.9 restricted integer partitions and Ferrers graphs](https://dlmf.nist.gov/26.9) is factual context. No copied tables, figures, prose or source. All bounded examples, interface, SVG illustration and tests are original. NASA Space Apps Create Your Own Challenge is broad educational inspiration only, not official entry or affiliation. No real resource allocation, finance, scheduling, personal data, stored input, external runtime or audio.
 
 See [security](SECURITY.md), [contributing](CONTRIBUTING.md), [support](SUPPORT.md) and [notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified deployment — 29 December 2026
+
+Exact source commit `fb0195399ebf957e576dcdf9b4675e8cfb0a0916` passed [Pages verification and deployment](https://github.com/brajesh31-dev/integer-partition-register/actions/runs/52528445369) and [CodeQL](https://github.com/brajesh31-dev/integer-partition-register/actions/runs/52528445374). A separate cell-growth oracle verified 420 configurations and 39,178 catalogue entries with 120,618 comparisons; the independent fixture passed 159,820 assertions. Actual live diagrams matched 4 + 2 to 2 + 2 + 1 + 1, native index ArrowUp drafted 4 + 1 + 1, and Apply/Undo synchronized the selected row and transpose. The 627-row catalogue at n=20 rendered a twenty-cell vertical strip and its horizontal conjugate. Lowering n clamped index to 1, invalid index 2 blocked Apply, n=8/max=3 had ten partitions, and the empty preset displayed one catalogue entry without tiles. Reset restored initial state. See [testing evidence](docs/TESTING.md).
