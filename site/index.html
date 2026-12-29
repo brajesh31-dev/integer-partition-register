@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integer Partition Register — exact Ferrers diagrams</title>
+<meta name="description" content="Explore bounded integer partitions, exact count, deterministic index and transposed Ferrers diagrams.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/integer-partition-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to partition bench</a>
+<header><span>INTEGER PARTITION / REGISTER</span><span>SUM STUDIES · PLATE 20</span></header>
+<main><section class="intro"><div><p class="label">ONE TOTAL / MANY UNORDERED SUMS</p>
+<h1>Stack the parts.<br>Keep the total.</h1>
+<p>Explore positive integer parts summing to a declared total from zero to twenty. The complete catalogue keeps parts nonincreasing so different orders of the same parts are counted once. Inspect a partition and its Ferrers transpose.</p></div>
+<img src="./art/register.svg" alt="Original drawn partition tile staircase" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / FERRERS DIAGRAMS</p>
+<div class="plots"><figure><figcaption>Selected partition</figcaption><svg id="shape" viewBox="0 0 220 220" role="img" aria-label="Applied Ferrers partition"></svg></figure>
+<figure><figcaption>Conjugate (transpose)</figcaption><svg id="transpose" viewBox="0 0 220 220" role="img" aria-label="Applied conjugate partition"></svg></figure>
+<figure><figcaption>Draft selected partition</figcaption><svg id="draft-shape" viewBox="0 0 220 220" role="img" aria-label="Draft Ferrers partition"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="transpose-receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / COMPLETE PARTITION CATALOGUE</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable descending partition catalogue">
+<table><caption>Largest-first lexicographic order (zero-based index)</caption>
+<thead><tr><th scope="col">Index</th><th scope="col">Partition</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Each filled square represents one unit. The transposed diagram swaps rows and columns, preserving the total even if it exceeds the original maximum-part restriction.</p></section>
+<aside><p class="label">PARTITION CONTROL / DRAFT</p>
+<label for="n">Total n (0–20)</label><input id="n" type="number" min="0" max="20" step="1" value="6">
+<label for="max">Maximum part (1–20)</label><input id="max" type="number" min="1" max="20" step="1" value="6">
+<label for="index">Partition index <span id="index-limit"></span></label><input id="index" type="number" min="0" max="10" step="1" value="2">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study totals</h2><div class="presets" id="presets"></div>
+<p>Changing total or maximum clamps the index when necessary. Invalid typed values cannot apply. Zero has one empty partition; a part may repeat any number of times within the total.</p>
+</aside></div>
+<section class="notes"><h2>Read the partitions</h2><p>Reference: <a href="https://dlmf.nist.gov/26.9">NIST DLMF restricted integer partitions and Ferrers graphs</a>. A partition is an unordered positive-part sum represented in nonincreasing order. This small model counts choices exactly and only examines declared mathematical totals.</p></section>
+</main><footer>Independent integer mathematics · positive parts · no stored data</footer><script type="module" src="./app.mjs"></script></body></html>
