@@ -1,0 +1,16 @@
+name: Partition or layout discrepancy
+description: Report reproducible integer partition behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: partition
+    attributes:
+      label: Mathematical total, maximum part, index and draft/applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed partition or count, browser and viewport
+    validations:
+      required: true
