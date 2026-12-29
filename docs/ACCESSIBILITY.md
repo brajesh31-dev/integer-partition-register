@@ -1,0 +1,3 @@
+# Accessibility
+
+Native numeric inputs and buttons support keyboard/touch. Visible labels and index bound, clear invalid status, separate applied/draft receipts identify state. Actual Ferrers diagrams are supplemental to the exact partition and conjugate text. The complete catalogue uses a native table, caption, headers and current-row indication. A keyboard-focusable local horizontal/vertical scroll region avoids page overflow and enables browsing long catalogues. No animation, flashing, remote fonts or audio. Browser fixtures cover representative widths and reduced-motion settings, not formal accessibility certification.
